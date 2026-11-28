@@ -1,0 +1,10 @@
+[
+  { "question": "How many days of paid annual leave do full-time employees get?", "document": "employee-handbook.md", "mustContain": ["24"] },
+  { "question": "How far in advance must leave requests be submitted?", "document": "employee-handbook.md", "mustContain": ["two weeks"] },
+  { "question": "What is the home office allowance for new hires?", "document": "employee-handbook.md", "mustContain": ["500"] },
+  { "question": "By when must security awareness training be completed?", "document": "employee-handbook.md", "mustContain": ["March 31"] },
+  { "question": "When will Billing API v1 be shut down?", "document": "api-migration-plan.md", "mustContain": ["2027-06-30"] },
+  { "question": "How do we prevent duplicate charges during retries?", "document": "api-migration-plan.md", "mustContain": ["idempotency"] },
+  { "question": "Who owns partner communication for the migration?", "document": "api-migration-plan.md", "mustContain": ["Daniel"] },
+  { "question": "What new features does version 2 of the billing API add?", "document": "api-migration-plan.md", "mustContain": ["pagination"] }
+]
