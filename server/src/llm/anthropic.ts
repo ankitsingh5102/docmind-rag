@@ -23,7 +23,7 @@ const SEARCH_TOOL: Anthropic.Tool = {
 
 const MAX_TOOL_ROUNDS = 5;
 
-/** Claude-backed provider: agentic retrieval via tool calling + structured outputs. */
+/** Anthropic API provider: agentic retrieval via tool calling + structured outputs. */
 export class AnthropicProvider implements LlmProvider {
   readonly name = "anthropic";
   private client = new Anthropic();

@@ -2,7 +2,7 @@
   "name": "docmind-rag",
   "version": "1.0.0",
   "private": true,
-  "description": "RAG document assistant: cited answers via Claude tool calling, structured extraction, pgvector, and an eval harness.",
+  "description": "RAG document assistant: cited answers via LLM tool calling, structured extraction, pgvector, and an eval harness.",
   "workspaces": ["server", "web"],
   "scripts": {
     "dev": "npm run dev -w server & npm run dev -w web",
