@@ -88,7 +88,14 @@ npm run eval      # golden-set eval (mock by default; set LLM_PROVIDER=anthropic
 npm run typecheck
 ```
 
-Current eval in mock mode: retrieval hit@4 **100%**, answer accuracy **100%**, citation rate **100%** on 8 golden questions.
+Results on the 8 golden questions:
+
+| Provider | Retrieval hit@4 | Answer accuracy | Citation rate |
+|---|---|---|---|
+| Mock (offline) | 100% | 100% | 100% |
+| Claude (`claude-opus-5-5`) | 100% | 100% | 100% |
+
+When the documents don't contain the answer, Claude searches with reworded queries and then says so instead of guessing.
 
 ## Design notes
 
